@@ -1,0 +1,99 @@
+/* ==========================================================================
+   KINETIC — Design Tokens (Apple Titanium & Obsidian Luxury Edition)
+   Zero blue — calibrated anodized obsidian, studio alabaster, warm titanium
+   ========================================================================== */
+
+:root {
+  /* Core Surfaces */
+  --bg-studio: #fbfbfd;
+  --bg-plinth: #f5f5f7;
+  --bg-card: #ffffff;
+  --bg-obsidian: #000000;
+  --bg-obsidian-elevated: #0d0d10;
+  --bg-obsidian-card: #161619;
+
+  /* Ink & Contrast (WCAG AA/AAA verified) */
+  --ink-primary: #1d1d1f;
+  --ink-secondary: #515154;
+  --ink-tertiary: #6e6e73;
+  --ink-on-dark: #f5f5f7;
+  --ink-on-dark-muted: #a1a1a6;
+
+  /* Luxury Accent — Brushed Warm Titanium & Obsidian (NO BLUE) */
+  --accent-primary: #1d1d1f;
+  --accent-primary-hover: #000000;
+  --accent-titanium: #b59b78;
+  --accent-titanium-light: #dbc4a4;
+  --accent-titanium-dark: #7d6749;
+  --accent-titanium-soft: rgba(181, 155, 120, 0.14);
+  --accent-titanium-glow: rgba(219, 196, 164, 0.24);
+
+  /* Metallic Display Text Gradients */
+  --grad-text-light: linear-gradient(180deg, #1d1d1f 0%, #52525b 100%);
+  --grad-text-dark: linear-gradient(180deg, #ffffff 15%, #9b9ba3 100%);
+  --grad-text-titanium: linear-gradient(135deg, #f5e6d0 0%, #c5a982 55%, #8f7450 100%);
+
+  /* Semantic */
+  --status-success: #15803d;
+  --status-success-bg: #ecfdf5;
+  --status-error: #b91c1c;
+  --status-error-bg: #fef2f2;
+
+  /* Borders & Hairlines */
+  --border-light: rgba(29, 29, 31, 0.08);
+  --border-light-strong: rgba(29, 29, 31, 0.18);
+  --border-dark: rgba(245, 245, 247, 0.12);
+  --border-dark-strong: rgba(245, 245, 247, 0.24);
+
+  /* Liquid Glass Surfaces */
+  --glass-light: rgba(251, 251, 253, 0.8);
+  --glass-dark: rgba(18, 18, 22, 0.72);
+  --glass-blur: saturate(180%) blur(22px);
+
+  /* Typography */
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Type Scale */
+  --text-hero: clamp(3rem, 7vw, 6rem);
+  --text-cinema: clamp(2.25rem, 5.2vw, 4.5rem);
+  --text-h2: clamp(2.15rem, 4.4vw, 3.65rem);
+  --text-h3: clamp(1.35rem, 2.2vw, 1.85rem);
+  --text-lead: clamp(1.0625rem, 1.55vw, 1.35rem);
+  --text-body: 1rem;
+  --text-sm: 0.875rem;
+  --text-xs: 0.75rem;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 9999px;
+
+  /* Spacing */
+  --container-max: 1240px;
+  --section-py: clamp(5rem, 9vw, 8.5rem);
+  --nav-height: 54px;
+
+  /* Elevation */
+  --shadow-subtle: 0 2px 12px rgba(0, 0, 0, 0.04);
+  --shadow-card: 0 18px 48px rgba(0, 0, 0, 0.07), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-modal: 0 32px 80px rgba(0, 0, 0, 0.28), 0 4px 16px rgba(0, 0, 0, 0.1);
+  --shadow-btn: 0 12px 28px rgba(0, 0, 0, 0.18);
+
+  /* Motion */
+  --ease-apple: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 300ms;
+  --duration-slow: 560ms;
+
+  /* Z-Index Scale */
+  --z-sticky: 20;
+  --z-nav: 30;
+  --z-backdrop: 40;
+  --z-drawer: 50;
+  --z-modal: 60;
+  --z-toast: 70;
+}

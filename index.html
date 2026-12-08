@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KINETIC — Architectural Performance Footwear</title>
+  <meta name="description" content="KINETIC AERO-01 Carbon. 185g Pebax® dual-density midsole engineered around a full-length forked aerospace carbon-plate geometry." />
+  <meta property="og:title" content="KINETIC — Architectural Performance Footwear" />
+  <meta property="og:description" content="Engineered down to 185 grams. Explore AERO-01 Carbon, Stride X, Vortex Low, and Monolith Trail." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <!-- Primary Liquid Glass Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-mark" href="#overview" aria-label="KINETIC Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>KINETIC</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#cinema-track" data-i18n="navLab">Engineering</a>
+        <a href="#closer-look" data-i18n="galleryTitle">Closer Look</a>
+        <a href="#lineup" data-i18n="navReleases">Releases</a>
+        <a href="#compare" data-i18n="navCompare">Compare</a>
+        <a href="#stores" data-i18n="navStores">Stores</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language selector">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="tr" aria-pressed="false">TR</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="open-search-btn" aria-label="Search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn bag-trigger" id="open-bag-btn" aria-label="Shopping Bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="bag-badge mono" id="bag-badge">0</span>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Apple-Style Sticky Product Sub-Navigation with Scroll Progress Hairline -->
+  <div class="product-subnav" id="product-subnav" aria-label="AERO-01 Carbon Navigation">
+    <div class="container subnav-inner">
+      <a href="#overview" class="subnav-title">AERO-01 Carbon</a>
+      <div class="subnav-right">
+        <div class="subnav-anchors">
+          <a href="#overview" data-i18n="subnavOverview">Overview</a>
+          <a href="#engineering" data-i18n="subnavEngineering">Engineering</a>
+          <a href="#lineup" data-i18n="subnavLineup">Lineup</a>
+          <a href="#compare" data-i18n="subnavCompare">Compare</a>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" data-quick-view="aero-01-carbon" data-i18n="buyNow">Buy — $240</button>
+      </div>
+    </div>
+    <div class="scroll-progress-bar" aria-hidden="true"></div>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
+    <a href="#overview" data-i18n="subnavOverview">Overview</a>
+    <a href="#engineering" data-i18n="navLab">Engineering</a>
+    <a href="#closer-look" data-i18n="galleryTitle">Take a closer look.</a>
+    <a href="#lineup" data-i18n="navReleases">Releases</a>
+    <a href="#compare" data-i18n="navCompare">Compare</a>
+    <a href="#stores" data-i18n="navStores">Stores</a>
+  </nav>
+
+  <main>
+    <!-- Chapter 1: Cinematic Studio Hero with Live Scroll Parallax -->
+    <section class="hero" id="overview">
+      <div class="container">
+        <div class="hero-header">
+          <div class="hero-kicker">
+            <span class="hero-kicker-dot" aria-hidden="true"></span>
+            <span data-i18n="heroKicker">Flagship Release · In Stock</span>
+          </div>
+          <h1 class="hero-title" data-i18n="heroTitle">AERO-01 Carbon.</h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            Engineered down to 185 grams. A full-length forked carbon plate suspended in dual-density Pebax® for effortless speed.
+          </p>
+        </div>
+
+        <div class="hero-stage" data-quick-view="aero-01-carbon" tabindex="0" role="button" aria-label="Configure AERO-01 Carbon">
+          <div class="hero-stage-meta mono">
+            <span id="hero-colorway-name">Chalk / Titanium</span>
+            <span>SKU KN-001 · EU 39–46</span>
+          </div>
+          <div class="hero-image-wrap">
+            <img
+              id="hero-product-image"
+              class="hero-image"
+              src="assets/images/aero-chalk.jpg"
+              alt="AERO-01 Carbon — Chalk / Titanium"
+            />
+          </div>
+        </div>
+
+        <div class="hero-controls">
+          <div class="colorway-bar" id="hero-colorway-bar" role="group" aria-label="Select Colorway"></div>
+
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary" data-quick-view="aero-01-carbon" data-i18n="heroPrimaryCta">
+              Configure &amp; Buy
+            </button>
+            <a href="#cinema-track" class="btn btn-ghost" data-i18n="heroSecondaryCta">
+              Explore Engineering
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-telemetry">
+          <div>
+            <div class="telemetry-value mono">185 g</div>
+            <div class="telemetry-label" data-i18n="statWeight">Featherweight</div>
+          </div>
+          <div>
+            <div class="telemetry-value mono">8 mm</div>
+            <div class="telemetry-label" data-i18n="statDrop">Heel-to-Toe Drop</div>
+          </div>
+          <div>
+            <div class="telemetry-value mono">38 / 30 mm</div>
+            <div class="telemetry-label" data-i18n="statStack">Stack Geometry</div>
+          </div>
+          <div>
+            <div class="telemetry-value mono">88%</div>
+            <div class="telemetry-label" data-i18n="statReturn">Energy Return</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 2: Apple Sticky Scroll-Scrubbed Cinema (260vh Continuous Motion) -->
+    <section class="cinema-scroll-track" id="cinema-track" aria-label="AERO-01 Carbon Scroll Story">
+      <div class="cinema-sticky">
+        <div class="cinema-glow" aria-hidden="true"></div>
+
+        <div class="cinema-stage">
+          <div class="cinema-shoe-wrap">
+            <img
+              class="cinema-shoe-img"
+              src="assets/images/aero-obsidian.jpg"
+              alt="AERO-01 Carbon Obsidian floating in dramatic dark cinema stage"
+            />
+
+            <div class="cinema-float-badge cinema-badge-1 mono">
+              <strong>1.4 mm</strong>
+              <span>Forked Carbon Core</span>
+            </div>
+
+            <div class="cinema-float-badge cinema-badge-2 mono">
+              <strong>88%</strong>
+              <span>Pebax® Rebound</span>
+            </div>
+          </div>
+
+          <div class="cinema-beats">
+            <div class="cinema-beat active">
+              <h2>
+                <span data-i18n="cinemaBeat1Title">Sculpted by wind.</span>
+                <span class="titanium-word" data-i18n="cinemaBeat1Accent">185 grams.</span>
+              </h2>
+              <p data-i18n="cinemaBeat1Desc">
+                Zero decorative overlays. Every millimeter of geometry exists solely to lower drag and reduce rotational mass.
+              </p>
+            </div>
+
+            <div class="cinema-beat">
+              <h2>
+                <span data-i18n="cinemaBeat2Title">Aerospace carbon.</span>
+                <span class="titanium-word" data-i18n="cinemaBeat2Accent">88% return.</span>
+              </h2>
+              <p data-i18n="cinemaBeat2Desc">
+                A full-length 1.4mm forked propulsion plate suspended inside supercritical dual-density Pebax®.
+              </p>
+            </div>
+
+            <div class="cinema-beat">
+              <h2>
+                <span data-i18n="cinemaBeat3Title">Built for kilometer</span>
+                <span class="titanium-word" data-i18n="cinemaBeat3Accent">thirty-five.</span>
+              </h2>
+              <p data-i18n="cinemaBeat3Desc">
+                When form fades and fatigue sets in, KINETIC keeps your cadence crisp to the finish line.
+              </p>
+              <div style="margin-top:1.15rem;">
+                <button type="button" class="btn btn-platinum btn-sm" data-quick-view="aero-01-carbon" data-i18n="buyNow">
+                  Buy — $240
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cinema-rail" aria-hidden="true">
+          <span class="cinema-rail-dot active"></span>
+          <span class="cinema-rail-dot"></span>
+          <span class="cinema-rail-dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 3: Anatomy of Propulsion (Interactive Obsidian Lab + Hotspots) -->
+    <section class="chapter-dark" id="engineering">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title" data-i18n="anatomyTitle">Anatomy of propulsion.</h2>
+          <p class="section-desc" data-i18n="anatomyDesc">
+            Every superfluous overlay has been removed. Only load-bearing fibers, aerospace composites, and high-durometer traction remain.
+          </p>
+        </div>
+
+        <div class="anatomy-grid">
+          <div class="anatomy-layers reveal" id="anatomy-layers" role="group" aria-label="Structural Layers"></div>
+
+          <div class="anatomy-visual reveal" data-parallax>
+            <div class="anatomy-img-box">
+              <img
+                src="assets/images/anatomy-cutaway.jpg"
+                alt="Exploded architectural cutaway of AERO-01 Carbon showing 3D-knit upper, forked carbon plate, and Pebax midsole"
+                loading="lazy"
+              />
+              <button type="button" class="anatomy-hotspot hotspot-upper mono" data-layer-id="upper">01 · 380 GSM Knit</button>
+              <button type="button" class="anatomy-hotspot hotspot-plate active mono" data-layer-id="plate">02 · 1.4mm Carbon</button>
+              <button type="button" class="anatomy-hotspot hotspot-outsole mono" data-layer-id="outsole">03 · 65A Bio-Rubber</button>
+            </div>
+            <div class="anatomy-readout">
+              <div>
+                <div class="readout-stat-val mono" id="anatomy-stat-val">88%</div>
+                <div class="readout-stat-lbl" id="anatomy-stat-lbl">Measured Energy Return</div>
+              </div>
+              <button type="button" class="btn btn-platinum btn-sm" data-quick-view="aero-01-carbon" data-i18n="buyNow">
+                Buy — $240
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 4: "Take a Closer Look." — Apple Horizontal Peeking Gallery -->
+    <section class="gallery-section" id="closer-look">
+      <div class="container">
+        <div class="gallery-header-row reveal">
+          <div>
+            <h2 class="section-title" data-i18n="galleryTitle">Take a closer look.</h2>
+            <p class="section-desc" data-i18n="galleryDesc">
+              Explore every finish, structural layer, and architectural space up close.
+            </p>
+          </div>
+          <div class="gallery-arrows">
+            <button type="button" class="circle-arrow" id="gallery-prev" aria-label="Previous gallery item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <button type="button" class="circle-arrow" id="gallery-next" aria-label="Next gallery item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="gallery-track reveal" id="gallery-track">
+          <article class="gallery-card" data-quick-view="aero-01-carbon" tabindex="0" role="button" aria-label="Chalk Titanium Quick View">
+            <div class="gallery-card-media">
+              <img src="assets/images/aero-chalk.jpg" alt="AERO-01 Carbon Chalk Titanium finish" loading="lazy" />
+            </div>
+            <div class="gallery-card-caption">
+              <div>
+                <h3 data-i18n="gallery1Title">Chalk / Titanium</h3>
+                <p data-i18n="gallery1Desc">Studio alabaster knit paired with anodized carbon sole.</p>
+              </div>
+              <button type="button" class="btn btn-ghost btn-sm" data-quick-view="aero-01-carbon" data-i18n="quickView">Quick View</button>
+            </div>
+          </article>
+
+          <article class="gallery-card gallery-card-dark" data-quick-view="aero-01-carbon" tabindex="0" role="button" aria-label="Obsidian Edition Quick View">
+            <div class="gallery-card-media">
+              <img src="assets/images/aero-obsidian.jpg" alt="AERO-01 Carbon Obsidian Edition" loading="lazy" />
+            </div>
+            <div class="gallery-card-caption">
+              <div>
+                <h3 data-i18n="gallery2Title">Obsidian Edition</h3>
+                <p data-i18n="gallery2Desc">Matte stealth finish with woven carbon weave glint.</p>
+              </div>
+              <button type="button" class="btn btn-ghost-dark btn-sm" data-quick-view="aero-01-carbon" data-i18n="quickView">Quick View</button>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-quick-view="aero-01-carbon" tabindex="0" role="button" aria-label="Concrete Minimal Quick View">
+            <div class="gallery-card-media">
+              <img src="assets/images/aero-concrete.jpg" alt="AERO-01 Carbon Concrete finish" loading="lazy" />
+            </div>
+            <div class="gallery-card-caption">
+              <div>
+                <h3 data-i18n="gallery3Title">Concrete Minimal</h3>
+                <p data-i18n="gallery3Desc">Cool architectural grey calibrated for urban tempo.</p>
+              </div>
+              <button type="button" class="btn btn-ghost btn-sm" data-quick-view="aero-01-carbon" data-i18n="quickView">Quick View</button>
+            </div>
+          </article>
+
+          <article class="gallery-card gallery-card-dark" data-scroll-to="#engineering" tabindex="0" role="button" aria-label="Propulsion Core Engineering">
+            <div class="gallery-card-media">
+              <img src="assets/images/anatomy-cutaway.jpg" alt="AERO-01 Carbon exploded propulsion core" loading="lazy" />
+            </div>
+            <div class="gallery-card-caption">
+              <div>
+                <h3 data-i18n="gallery4Title">Propulsion Core</h3>
+                <p data-i18n="gallery4Desc">Three-layer exploded anatomy of AERO-01 Carbon.</p>
+              </div>
+              <a href="#engineering" class="btn btn-ghost-dark btn-sm" data-i18n="navLab">Engineering</a>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-open-fitting="Zurich" tabindex="0" role="button" aria-label="Zurich Flagship Fitting">
+            <div class="gallery-card-media">
+              <img src="assets/images/flagship-store.jpg" alt="KINETIC Zurich flagship architectural boutique" loading="lazy" />
+            </div>
+            <div class="gallery-card-caption">
+              <div>
+                <h3 data-i18n="gallery5Title">Zurich Flagship</h3>
+                <p data-i18n="gallery5Desc">Travertine, glass, and 3D gait telemetry studio.</p>
+              </div>
+              <button type="button" class="btn btn-ghost btn-sm" data-open-fitting="Zurich" data-i18n="bookFitting">Book Fitting</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 5: Lush Bento Highlights with Animated Counting Telemetry -->
+    <section class="section-plinth">
+      <div class="container">
+        <div class="section-head section-head-center reveal">
+          <h2 class="section-title" data-i18n="bentoHeading">Precision in every gram.</h2>
+          <p class="section-desc" data-i18n="bentoSub">
+            Measured in our Zurich biomechanics lab across 40,000 kilometers of road and alpine testing.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-tile bento-span-7 reveal" data-parallax style="--bento-speed:-22px">
+            <div>
+              <div class="bento-big-num mono" data-count-to="185" data-count-suffix=" g">185 g</div>
+              <h3 class="bento-title" data-i18n="bento1Title">Lighter than air feels.</h3>
+              <p class="bento-text" data-i18n="bento1Desc">
+                At 185 grams in EU 42, AERO-01 disappears on foot past kilometer thirty.
+              </p>
+            </div>
+            <div class="bento-thumb">
+              <img src="assets/images/aero-chalk.jpg" alt="AERO-01 ultralight profile" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="bento-tile bento-tile-titanium bento-span-5 reveal" data-parallax style="--bento-speed:18px">
+            <div class="bento-big-num mono" data-count-to="88" data-count-suffix="%">88%</div>
+            <div>
+              <h3 class="bento-title" data-i18n="bento2Title">Measured energy return.</h3>
+              <p class="bento-text" data-i18n="bento2Desc">
+                Supercritical Pebax® paired with a 1.4mm carbon fork rebounds cleanly on every stride.
+              </p>
+            </div>
+          </article>
+
+          <article class="bento-tile bento-tile-dark bento-span-5 reveal" data-parallax style="--bento-speed:-18px">
+            <div class="bento-big-num mono" data-count-to="380" data-count-suffix=" GSM">380 GSM</div>
+            <div>
+              <h3 class="bento-title" data-i18n="bento3Title">Zero-seam monofilament lockdown.</h3>
+              <p class="bento-text" data-i18n="bento3Desc">
+                380 GSM precision-knitted upper conforms around the arch with zero hot spots or glue seams.
+              </p>
+            </div>
+          </article>
+
+          <article class="bento-tile bento-span-7 reveal" data-parallax style="--bento-speed:20px">
+            <div>
+              <div class="bento-big-num mono" data-count-to="68" data-count-suffix="% Bio">68% Bio</div>
+              <h3 class="bento-title" data-i18n="bento4Title">Wet-pavement authority.</h3>
+              <p class="bento-text" data-i18n="bento4Desc">
+                68% recycled bio-rubber outsole tuned to 65A shore hardness for confidence on rain-slick asphalt.
+              </p>
+            </div>
+            <div class="bento-thumb">
+              <img src="assets/images/monolith-trail.jpg" alt="Bio-rubber traction compound detail" loading="lazy" />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 6: The Lineup (Filterable Collection) -->
+    <section class="section-light" id="lineup">
+      <div class="container">
+        <div class="lineup-toolbar reveal">
+          <div>
+            <h2 class="section-title" data-i18n="lineupTitle">The Lineup.</h2>
+            <p class="section-desc" data-i18n="lineupDesc">
+              Four silhouettes calibrated for distinct surfaces, cadences, and distances.
+            </p>
+          </div>
+          <div class="filter-pills" role="group" aria-label="Filter Silhouettes">
+            <button type="button" class="filter-pill active" data-filter="all" aria-pressed="true" data-i18n="filterAll">All Models</button>
+            <button type="button" class="filter-pill" data-filter="racing" aria-pressed="false" data-i18n="filterRacing">Road Racing</button>
+            <button type="button" class="filter-pill" data-filter="tempo" aria-pressed="false" data-i18n="filterTempo">Daily Tempo</button>
+            <button type="button" class="filter-pill" data-filter="trail" aria-pressed="false" data-i18n="filterTrail">Trail</button>
+          </div>
+        </div>
+
+        <div class="product-grid reveal" id="product-grid"></div>
+      </div>
+    </section>
+
+    <!-- Chapter 7: Compare Models (Apple-Style Side-by-Side) -->
+    <section class="section-plinth" id="compare">
+      <div class="container">
+        <div class="section-head section-head-center reveal">
+          <h2 class="section-title" data-i18n="compareTitle">Compare silhouettes.</h2>
+          <p class="section-desc" data-i18n="compareDesc">
+            Choose models side by side to match weight, plate geometry, and terrain.
+          </p>
+        </div>
+
+        <div class="compare-wrap reveal">
+          <div class="compare-grid" id="compare-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 8: Flagship Fitting Labs & Boutiques -->
+    <section class="section-light" id="stores">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title" data-i18n="storesTitle">Flagship Fitting Labs.</h2>
+          <p class="section-desc" data-i18n="storesDesc">
+            Experience 3D gait telemetry and private sizing appointments in our architectural spaces.
+          </p>
+        </div>
+
+        <div class="stores-layout">
+          <div class="stores-hero-card reveal" data-parallax>
+            <img
+              src="assets/images/flagship-store.jpg"
+              alt="KINETIC minimalist architectural flagship footwear boutique with travertine walls and concrete display plinths"
+              loading="lazy"
+            />
+            <div class="stores-hero-overlay">
+              <h3 style="margin:0 0 0.45rem; font-size:1.5rem; letter-spacing:-0.025em;" data-i18n="storesOverlayTitle">
+                Book a Private Gait Session
+              </h3>
+              <p style="margin:0 0 1.25rem; font-size:0.95rem; color:rgba(255,255,255,0.82); max-width:44ch;" data-i18n="storesOverlayDesc">
+                30-minute complimentary biomechanical assessment with our lab specialists.
+              </p>
+              <button type="button" class="btn btn-platinum" data-open-fitting="Zurich" data-i18n="bookFitting">
+                Book Fitting
+              </button>
+            </div>
+          </div>
+
+          <div class="stores-list reveal" id="stores-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 9: Apple Keynote Closing Finale (Scroll-Scrubbed Obsidian Stage) -->
+    <section class="finale-section" data-parallax>
+      <div class="finale-glow" aria-hidden="true"></div>
+      <div class="container finale-inner reveal">
+        <h2 class="finale-title">
+          <span data-i18n="finaleTitle">Ready to run at</span>
+          <span data-i18n="finaleAccent">185 grams.</span>
+        </h2>
+        <p class="finale-sub" data-i18n="finaleSub">
+          Configure AERO-01 Carbon in three architectural finishes with complimentary express courier delivery.
+        </p>
+        <div class="hero-cta-row">
+          <button type="button" class="btn btn-platinum" data-quick-view="aero-01-carbon" data-i18n="heroPrimaryCta">
+            Configure &amp; Buy
+          </button>
+          <button type="button" class="btn btn-ghost-dark" data-open-fitting="Zurich" data-i18n="bookFitting">
+            Book Fitting
+          </button>
+        </div>
+        <img
+          class="finale-shoe"
+          src="assets/images/aero-concrete.jpg"
+          alt="AERO-01 Carbon Concrete architectural finale"
+          data-quick-view="aero-01-carbon"
+          tabindex="0"
+          role="button"
+          loading="lazy"
+        />
+      </div>
+    </section>
+  </main>
+
+  <!-- Apple-Style Multi-Column Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-mark" href="#overview">
+            <span class="brand-dot" aria-hidden="true"></span>
+            <span>KINETIC</span>
+          </a>
+          <p style="margin:0.9rem 0 0; font-size:0.9rem; color:var(--ink-secondary); max-width:30ch;" data-i18n="footerTagline">
+            Architectural performance footwear engineered in Zurich.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title" data-i18n="footerShop">Shop</h3>
+          <ul class="footer-links">
+            <li><button type="button" data-quick-view="aero-01-carbon">AERO-01 Carbon</button></li>
+            <li><button type="button" data-quick-view="stride-x">STRIDE X</button></li>
+            <li><button type="button" data-quick-view="vortex-low">VORTEX LOW</button></li>
+            <li><button type="button" data-quick-view="monolith-trail">MONOLITH TRAIL</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title" data-i18n="footerCompany">KINETIC Lab</h3>
+          <ul class="footer-links">
+            <li><a href="#engineering" data-i18n="navLab">Engineering</a></li>
+            <li><a href="#compare" data-i18n="navCompare">Compare</a></li>
+            <li><button type="button" data-open-size-guide data-i18n="sizeGuide">Size Guide</button></li>
+            <li><button type="button" data-open-fitting="Zurich" data-i18n="bookFitting">Book Fitting</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title" data-i18n="footerNewsletter">Release Dispatches</h3>
+          <p style="margin:0; font-size:0.875rem; color:var(--ink-secondary);" data-i18n="footerNewsletterDesc">
+            Early access to numbered drops and lab prototypes.
+          </p>
+          <form class="newsletter-form" id="newsletter-form">
+            <label for="newsletter-email" class="sr-only">Email</label>
+            <input
+              id="newsletter-email"
+              type="email"
+              class="text-input"
+              required
+              data-i18n-placeholder="emailPlaceholder"
+              placeholder="name@domain.com"
+            />
+            <button type="submit" class="btn btn-dark btn-sm" style="flex-shrink:0;" data-i18n="subscribe">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 KINETIC LABS AG · Zurich</span>
+        <div style="display:flex; flex-wrap:wrap; gap:1.25rem;">
+          <button type="button" data-info-modal="terms" data-i18n="terms">Terms</button>
+          <button type="button" data-info-modal="privacy" data-i18n="privacy">Privacy</button>
+          <button type="button" data-info-modal="shipping" data-i18n="shipping">Shipping &amp; Returns</button>
+          <button type="button" data-info-modal="contact" data-i18n="contact">Contact</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Backdrop -->
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+  <!-- Slide-Over Shopping Bag Drawer -->
+  <aside class="drawer" id="bag-drawer" role="dialog" aria-modal="true" aria-labelledby="bag-drawer-title">
+    <div class="drawer-head">
+      <h2 class="drawer-title" id="bag-drawer-title" data-i18n="bagLabel">Bag</h2>
+      <button type="button" class="icon-btn" data-close-overlays aria-label="Close Bag">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="bag-drawer-body"></div>
+    <div class="drawer-foot" id="bag-drawer-foot"></div>
+  </aside>
+
+  <!-- Shared Accessible Modal -->
+  <div class="modal" id="app-modal" role="dialog" aria-modal="true" aria-labelledby="app-modal-title">
+    <div class="modal-panel" id="app-modal-panel">
+      <div class="modal-head">
+        <h2 class="drawer-title" id="app-modal-title">Details</h2>
+        <button type="button" class="icon-btn" data-close-overlays aria-label="Close Dialog">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="app-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Region -->
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
